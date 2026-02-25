@@ -10,6 +10,20 @@ No shortcuts.
 
 ---
 
+## 🧠 Phase 0 — Demystifying Language Models
+**From Random Numbers to Language**
+
+Goal:
+- Remove the “black box” feeling around LLMs
+- Understand training, loss, and generation from first principles
+
+Outcome:
+- Built and trained a language model from scratch
+- Understood why it works and why it fails
+- Established foundations for Transformers and modern LLMs
+
+---
+
 ## 🖥️ System Setup
 - CPU: Intel i5 (13th Gen)
 - RAM: 8 GB
@@ -28,6 +42,18 @@ No shortcuts.
 - Observed loss decreasing and text generation
 
 File: `lesson_01_char_lm.py`
+
+## 🧠 Phase 0 — Demystifying Language Models
+**From Random Numbers to Language**
+
+Goal:
+- Remove the “black box” feeling around LLMs
+- Understand training, loss, and generation from first principles
+
+Outcome:
+- Built and trained a language model from scratch
+- Understood why it works and why it fails
+- Established foundations for Transformers and modern LLMs
 
 ---
 
